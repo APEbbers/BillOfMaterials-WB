@@ -29,7 +29,7 @@
     <workbench>
       <freecadmin>0.21.0</freecadmin>
       <icon>Resources/Icons/BillOfMaterialsWB.svg</icon>
-      <depend optional="False" type="python">defusedxml</depend>
+      <depend type="python">defusedxml</depend>
       <classname>BillOfMaterialsWB</classname>
       <subdirectory>./</subdirectory>
     </workbench>
